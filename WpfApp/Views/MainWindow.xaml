@@ -1,0 +1,48 @@
+﻿<Window xmlns:WpfApp1="clr-namespace:WpfApp1"
+    x:Class="WpfApp1.Views.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+         xmlns:prism="http://prismlibrary.com/"
+        prism:ViewModelLocator.AutoWireViewModel="True"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:WpfApp1" xmlns:ViewModels="clr-namespace:WpfApp1.ViewModels" d:DataContext="{d:DesignInstance Type=ViewModels:MainWindowViewModels}"
+        mc:Ignorable="d"
+        Title="MainWindow" Height="450" Width="800" Background="Black">
+    <!--
+    x:Class="Wpf_OJT.MainWindow"
+        このXAMLに対応したC#コードビハインドのクラス
+    
+    xmlns（名前空間の定義）
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        WPFの基本UI要素（ButtonVisual Studioなどで使う）(<Button> <Grid>など) 
+    
+    xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        XAMLの構文や機能を定義する名前空間(<Button x:Name="myButton" />など)
+    
+    xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        デザイン時専用の名前空間（Visual StudioやBlendでの表示用）
+        例：d:DataContext="{d:DesignInstance local:MyViewModel}"
+        → デザイン画面で仮のデータを表示するために使う。
+    
+    xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        マークアップ互換性（古いバージョンとの互換性）
+    
+    xmlns:local="clr-namespace:Wpf_OJT"
+        このプロジェクト内のクラスやリソースを使うため
+    
+    mc:Ignorable="d"
+        Ignorable="d" は、「d: で始まる属性は実行時に無視してOKですよ」という意味
+    
+    Title="MainWindow"
+        ウィンドウのタイトルバーに表示される文字
+     Height="450" Width="800"
+        ウィンドウのサイズ
+    -->
+    <Grid>
+
+        <TextBlock Text="{Binding Message}" FontSize="16" HorizontalAlignment="Center" VerticalAlignment="Top" Margin="0,30,0,0" Padding="10" Foreground="White"/>
+        <Button Content="クリック" Width="100" Height="30" VerticalAlignment="Center" HorizontalAlignment="Center" Command="{Binding ClickCommand}" />
+
+    </Grid>
+</Window>
